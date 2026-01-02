@@ -1,0 +1,5 @@
+{
+  "name": "CourseGen AI Studio",
+  "description": "An AI-powered learning course generator with integrated image creation, editing (Nano Banana), and an AI tutor chatbot.",
+  "requestFramePermissions": []
+}
